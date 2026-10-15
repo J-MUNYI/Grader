@@ -1,0 +1,19 @@
+# Build output
+target/
+out/
+exports/
+
+# Real class data (keep student records out of version control)
+data/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db

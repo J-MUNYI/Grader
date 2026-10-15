@@ -1,0 +1,22 @@
+# Sample data: fictional students for trying out the app
+STUDENT,S001,Amina Wanjiru
+STUDENT,S002,Brian Otieno
+STUDENT,S003,Cynthia Mwangi
+STUDENT,S004,David Kamau
+STUDENT,S005,Esther Njeri
+STUDENT,S006,Felix Mutua
+MARK,S001,Mathematics,82
+MARK,S001,English,76
+MARK,S001,Science,88
+MARK,S002,Mathematics,64
+MARK,S002,English,58
+MARK,S002,Science,70
+MARK,S003,Mathematics,45
+MARK,S003,English,52
+MARK,S003,Science,41
+MARK,S004,Mathematics,30
+MARK,S004,English,38
+MARK,S004,Science,35
+MARK,S005,Mathematics,64
+MARK,S005,English,58
+MARK,S005,Science,70
